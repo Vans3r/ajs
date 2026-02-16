@@ -13,8 +13,8 @@
   "license": "ISC",
   "author": "",
   "main": "dist/index.js",
-    "publishConfig": {
-    "registry":"https://npm.pkg.github.com/"
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com/"
   },
   "scripts": {
     "build": "webpack --mode production"
@@ -26,5 +26,8 @@
     "babel-loader": "^10.0.0",
     "webpack": "^5.105.2",
     "webpack-cli": "^6.0.1"
+  },
+  "dependencies": {
+    "@vans3r/ajs": "^1.0.0"
   }
 }
